@@ -1,0 +1,24 @@
+{
+    "test_name": "红韵寻踪·研学实践报告生成",
+    "student": {
+        "name": "谢曦安",
+        "student_id": "2025311882",
+        "class": "智251"
+    },
+    "research": {
+        "theme": "红韵寻踪·自主研学实践——走进北大红楼，感悟五四精神",
+        "location": "北京市东城区五四大街29号 北大红楼",
+        "start_date": "4月27日",
+        "end_date": "4月28日",
+        "category": "红韵寻踪"
+    },
+    "expected_output": {
+        "format": "docx",
+        "min_word_count": 1500,
+        "sections": ["调研背景", "调研过程", "调研收获", "调研感悟", "支撑材料"],
+        "has_info_table": true
+    },
+    "test_result": "PASS",
+    "test_date": "2026-05-24",
+    "notes": "实际生成的 docx 文件约 27KB，内容完整，格式规范"
+}

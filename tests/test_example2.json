@@ -1,0 +1,24 @@
+{
+    "test_name": "智探行业·AI行业调研报告生成",
+    "student": {
+        "name": "张三",
+        "student_id": "2024123456",
+        "class": "软241"
+    },
+    "research": {
+        "theme": "智探未来·人工智能行业调研——走进腾讯",
+        "location": "深圳市南山区 腾讯滨海大厦",
+        "start_date": "7月15日",
+        "end_date": "7月15日",
+        "category": "智探行业"
+    },
+    "expected_output": {
+        "format": "docx",
+        "min_word_count": 1500,
+        "sections": ["调研背景", "调研过程", "调研收获", "调研感悟", "支撑材料"],
+        "has_info_table": true
+    },
+    "test_result": "PASS",
+    "test_date": "2026-05-24",
+    "notes": "行业调研风格报告，内容侧重技术分析和行业洞察"
+}
